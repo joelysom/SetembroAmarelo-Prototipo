@@ -1,0 +1,283 @@
+.download-panel {
+  background: #ff914d !important;
+  color: #fff !important;
+  box-shadow: 0 2px 0 rgba(0,0,0,0.06);
+}
+.download-panel h2 {
+  color: #fff;
+}
+.download-panel .btn.btn-yellow {
+  background: #fff200;
+  color: #ff914d;
+}
+:root{
+  --blue:#4f94b7;
+  --muted:#f1f1f1;
+  --peach:#ef7f56;
+  --green:#5fb58f;
+  --yellow:#e6b24b;
+  --text:#333;
+  --card-bg:#ffffff;
+  --max-width:1100px;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  font-family: "Lato", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color:var(--text);
+  margin:0;
+  background: #f8f8f8;
+  -webkit-font-smoothing:antialiased;
+}
+
+.container{
+  width:90%;
+  max-width:var(--max-width);
+  margin:0 auto;
+}
+
+/* Sections */
+.section{
+  padding:48px 0;
+  background:transparent;
+}
+.section--light{background:#fff}
+.section--muted{background:var(--muted)}
+.section--split{background:#fff;padding:0}
+
+/* Two column layout for first section */
+.two-columns{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap:28px;
+  align-items:start;
+}
+
+/* media column */
+.media-col .hero-image{
+  width:100%;
+  height:auto;
+  display:block;
+  border-radius:2px;
+  box-shadow:0 2px 0 rgba(0,0,0,0.06);
+}
+
+/* content column: heading card and two info boxes */
+.card .eyebrow{
+  color:var(--blue);
+  font-family: "Montserrat", sans-serif;
+  font-weight:700;
+  letter-spacing:1px;
+  margin:0 0 18px 0;
+  font-size:20px;
+}
+
+/* grid of two info boxes */
+.cards-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:20px;
+  margin-bottom:30px;
+}
+
+.info-box{
+  background:#efefef;
+  padding:22px;
+  box-shadow:0 1px 0 rgba(0,0,0,0.03);
+}
+.info-box h3{
+  color:var(--blue);
+  font-family:"Montserrat",sans-serif;
+  margin:0 0 10px 0;
+  font-size:16px;
+}
+.info-box p{margin:0 0 16px 0;line-height:1.5}
+.btn{
+  display:inline-block;
+  text-decoration:none;
+  padding:12px 20px;
+  border-radius:4px;
+  font-weight:600;
+  font-family:"Montserrat",sans-serif;
+  letter-spacing:0.6px;
+  box-shadow:0 2px 0 rgba(0,0,0,0.06);
+}
+.btn-peach{background:var(--peach); color:#fff}
+.btn-yellow{background:var(--yellow); color:#fff}
+.btn.small{padding:10px 16px;}
+
+/* map style */
+.map-title{
+  color:var(--blue);
+  font-family:"Montserrat",sans-serif;
+  margin:24px 0 12px 0;
+}
+.map-wrapper{
+  width:100%;
+  height:260px;
+  background:#ddd;
+  overflow:hidden;
+  border-radius:2px;
+  box-shadow:inset 0 0 0 1px rgba(0,0,0,0.02);
+}
+.map-wrapper iframe{
+  width:100%;
+  height:100%;
+  border:0;
+}
+
+/* SECTION 1 - three mini cards */
+.three-columns{
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap:24px;
+  padding:28px 0;
+}
+.mini-card{
+  background:#fff;
+  padding:22px;
+  box-shadow:0 2px 0 rgba(0,0,0,0.04);
+}
+.mini-card h4{
+  color:var(--blue);
+  margin:0 0 12px 0;
+  font-family:"Montserrat",sans-serif;
+  font-weight:700;
+}
+.mini-card p{margin:0 0 16px 0;line-height:1.5;}
+
+/* large row under mini cards */
+.large-row{
+  margin-top:24px;
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap:28px;
+  align-items:start;
+}
+
+/* green CTA card */
+.green-cta{
+  background:var(--green);
+  color:#fff;
+  padding:28px;
+  position:relative;
+  min-height:360px;
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-start;
+}
+.green-cta h2{
+  margin:0 0 18px 0;
+  font-family:"Montserrat",sans-serif;
+  font-weight:700;
+  font-size:26px;
+  letter-spacing:1px;
+}
+.green-media{
+  background:rgba(255,255,255,0.06);
+  padding:12px;
+  border-radius:2px;
+  margin-bottom:20px;
+}
+.green-media img{width:100%; display:block;}
+
+/* heart icon */
+.heart-icon{
+  position:absolute;
+  right:16px;
+  bottom:14px;
+  font-size:34px;
+  opacity:0.95;
+}
+
+/* black video placeholder */
+.video-placeholder{
+  background:#000;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  min-height:360px;
+}
+.video-img{width:100%; height:100%; object-fit:cover}
+
+/* ===== SEÇÃO SAIBA MAIS ===== */
+.saiba-mais {background:#fff; padding:0}
+
+/* HERO SPLIT */
+.hero-split{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  min-height:420px;
+}
+.hero-image img{width:100%; height:100%; object-fit:cover}
+.grayscale{filter:grayscale(100%)}
+.hero-panel{
+  background:var(--blue);
+  color:#fff;
+  padding:60px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+}
+.hero-panel .kicker{margin:0 0 12px; opacity:0.9}
+.hero-panel h2{
+  font-family:"Montserrat",sans-serif;
+  font-weight:700;
+  margin:0 0 16px;
+  font-size:28px;
+  line-height:1.2;
+}
+.hero-panel .lead{margin:0 0 22px; font-size:17px; line-height:1.5;}
+
+/* BLOCO DOWNLOAD */
+.download-block{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap:40px;
+  padding:60px 8%;
+  align-items:center;
+}
+.download-text h2{
+  color:#fff;
+  background:var(--green);
+  display:inline-block;
+  padding:10px 14px;
+  margin:0 0 18px;
+  font-family:"Montserrat",sans-serif;
+}
+.download-text p{margin:0 0 20px; line-height:1.5}
+.download-text .btn{margin-top:8px}
+.download-image img{width:100%; max-width:400px;}
+
+/* RESPONSIVO */
+@media (max-width:980px){
+  .hero-split{grid-template-columns:1fr}
+  .download-block{grid-template-columns:1fr}
+  .hero-panel{padding:40px}
+}
+
+
+/* bottom split: download and books */
+.split-bottom{clear:both; display:flex; gap:30px; align-items:center; padding:44px 5%;}
+.green-block{
+  background:var(--green);
+  color:#fff;
+  flex:1;
+  padding:28px;
+  border-radius:2px;
+}
+.books-area{flex:1; display:flex; align-items:center; justify-content:center; background:transparent}
+.books-img{max-width:320px; width:100%;}
+
+/* footer */
+.site-footer{padding:28px 0; text-align:center; color:#888; font-size:14px}
+
+/* responsive */
+@media (max-width:980px){
+  .two-columns, .three-columns, .large-row{grid-template-columns:1fr}
+  .section--split .split-left, .section--split .split-right{width:100%; float:none}
+  .split-bottom{flex-direction:column}
+  .map-wrapper{height:220px}
+  .green-cta{min-height:260px}
+}
