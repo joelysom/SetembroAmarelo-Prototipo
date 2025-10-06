@@ -1,6 +1,6 @@
-// Limit slider paragraph text characters and add "..." + read more button with a link.
+// Limita os caracteres do parágrafo do slider e adiciona "..." + botão "ler mais" com link.
 document.addEventListener("DOMContentLoaded", function() {
-    // Limit slider paragraph text.
+    // Limita o texto do parágrafo do slider.
     const slideParagraphs = document.querySelectorAll(".slide-paragraph");
 
     slideParagraphs.forEach((slideParagraph) => {
@@ -13,7 +13,7 @@ document.addEventListener("DOMContentLoaded", function() {
         }
     });
 
-    // Limit video card paragraph text.
+    // Limita o texto do parágrafo dos cards de vídeo.
     const videoParagraphs = document.querySelectorAll(".video-paragraph");
 
     videoParagraphs.forEach((videoParagraph) => {
@@ -27,7 +27,7 @@ document.addEventListener("DOMContentLoaded", function() {
     });
 });
 
-// Load first slide
+// Carrega o primeiro slide
 window.addEventListener("DOMContentLoaded", () => {
     const firstSlide = document.querySelector(".first-slide");
     const firstSlideBtn = document.querySelector(".first-slide-btn");
@@ -41,7 +41,7 @@ window.addEventListener("DOMContentLoaded", () => {
     firstIndicatorBar.classList.add("active");
 });
 
-// Javascript for slider
+// JavaScript para o slider
 const slider = document.querySelector(".slider");
 const slides = slider.querySelectorAll(".slide");
 const numberOfSlides = slides.length;
@@ -49,7 +49,7 @@ const slideBtns = document.querySelectorAll(".slide-btn");
 const slideIndicatorBars = document.querySelectorAll(".indicator-bar");
 var slideNumber = 0;
 
-// Slider autoplay
+// Reprodução automática do slider
 var playSlider;
 
 var repeater = () => {
@@ -79,11 +79,11 @@ var repeater = () => {
 }
 repeater();
 
-// Slider next/prev buttons navigation.
+// Navegação pelos botões próximo/anterior do slider.
 const nextBtn = document.querySelector(".next-btn");
 const prevBtn = document.querySelector(".prev-btn");
 
-// Slider next button navigation.
+// Ação do botão "próximo" do slider.
 nextBtn.addEventListener("click", () => {
     slides.forEach((slide) => {
         slide.classList.remove("active");
@@ -111,7 +111,7 @@ nextBtn.addEventListener("click", () => {
     repeater();
 });
 
-// Slider previous button navigation.
+// Ação do botão "anterior" do slider.
 prevBtn.addEventListener("click", () => {
     slides.forEach((slide) => {
         slide.classList.remove("active");
@@ -139,7 +139,7 @@ prevBtn.addEventListener("click", () => {
     repeater();
 });
 
-// Slider pagination.
+// Paginação do slider.
 var slideBtnNav = function(slideBtnClick){
     slides.forEach((slide) => {
         slide.classList.remove("active");
@@ -167,7 +167,7 @@ slideBtns.forEach((slideBtn, i) => {
     });
 });
 
-// Javascript for video modals.
+// JavaScript para modais de vídeo.
 slides.forEach((slide, i) => {
     let watchVideoBtn = slide.querySelector(".watch-video-btn");
     let slideVideoModal = slide.querySelector(".slide-video-modal");
@@ -175,7 +175,7 @@ slides.forEach((slide, i) => {
     let videoCloseBtn = slide.querySelector(".video-close-btn");
     let animalVideo = slide.querySelector(".animal-video");
 
-    // Open video modals on click watch video buttons.
+    // Abre o modal de vídeo ao clicar no botão de assistir.
     watchVideoBtn.addEventListener("click", () => {
         slideVideoModal.classList.add("active");
 
@@ -183,23 +183,23 @@ slides.forEach((slide, i) => {
             videoModalContent.classList.add("active");
         }, 300);
 
-        // Play animal video on click watch video button.
+        // Reproduz o vídeo do animal ao clicar no botão de assistir.
         animalVideo.play();
 
-        // Stop slider autoplay on click watch video button.
+        // Para a reprodução automática do slider ao clicar no botão de assistir.
         if(slideVideoModal.classList.contains("active")){
             clearInterval(playSlider);
         }
     });
 
-    // Reset current slide autoplay time on mouseover the slide video modal.
+    // Reinicia o tempo de autoplay do slide ao passar o mouse sobre o modal de vídeo do slide.
     // slideVideoModal.addEventListener("mouseover", () => {
     //     clearInterval(playSlider);
     // });
 
-    // Close video modals on click video modals close buttons.
+    // Fecha os modais de vídeo ao clicar no botão de fechar.
     const videoClose = function(closeBtnClick){
-        // Restart the current slide indicator bar on click the video close button.
+        // Reinicia a barra indicadora do slide atual ao clicar no botão de fechar o vídeo.
         slideIndicatorBars.forEach((slideIndicatorBar) => {
             slideIndicatorBar.classList.remove("active");
         });
@@ -226,19 +226,19 @@ slides.forEach((slide, i) => {
     });
 });
 
-// Sticky header, smooth scroll and active link highlighting
+// Cabeçalho fixo (sticky), rolagem suave e destaque do link ativo
 document.addEventListener('DOMContentLoaded', function() {
     const header = document.getElementById('site-header');
     const nav = document.getElementById('site-nav');
     const navToggle = document.getElementById('nav-toggle');
     const navLinks = nav.querySelectorAll('a[data-target]');
 
-    // Toggle mobile nav
+    // Alterna o menu móvel
     navToggle.addEventListener('click', () => {
         header.classList.toggle('open');
     });
 
-    // Smooth scroll behavior for links
+    // Comportamento de rolagem suave para os links
     navLinks.forEach(link => {
         link.addEventListener('click', function(e) {
             e.preventDefault();
@@ -246,17 +246,17 @@ document.addEventListener('DOMContentLoaded', function() {
             const targetEl = document.getElementById(targetId);
             if(!targetEl) return;
 
-            // Close mobile nav if open
+            // Fecha o menu móvel se estiver aberto
             if(header.classList.contains('open')) header.classList.remove('open');
 
-            const headerOffset = header.offsetHeight + 8; // small offset
+            const headerOffset = header.offsetHeight + 8; // pequeno deslocamento
             const targetPosition = targetEl.getBoundingClientRect().top + window.pageYOffset - headerOffset;
 
             window.scrollTo({ top: targetPosition, behavior: 'smooth' });
         });
     });
 
-    // Highlight active nav link while scrolling
+    // Destaca o link ativo da navegação enquanto a página é rolada
     const sections = Array.from(navLinks).map(l => document.getElementById(l.getAttribute('data-target'))).filter(Boolean);
 
     const observerOptions = { root: null, rootMargin: '0px 0px -60% 0px', threshold: 0 };
@@ -273,7 +273,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
     sections.forEach(s => observer.observe(s));
 
-    // Add sticky class on scroll for shadow effect
+    // Adiciona a classe 'sticky' ao rolar para efeito de sombra
     let lastScroll = 0;
     window.addEventListener('scroll', () => {
         const current = window.pageYOffset;
